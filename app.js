@@ -254,3 +254,5 @@ app.use((err,req,res,next)=> {
     let {status = 500,message = "Something Went Worng"} = err
     res.status(status).render("listings/err",{message})
 })
+
+// end
